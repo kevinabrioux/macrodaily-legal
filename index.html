@@ -65,13 +65,13 @@
 
 <header id="en">
   <h1>MacroDaily — Privacy Policy</h1>
-  <p class="meta">Last updated: 6 December 2026</p>
+  <p class="meta">Last updated: 13 December 2026</p>
   <p class="lang"><a href="#fr">Lire en français ↓</a></p>
 </header>
 
 <div class="summary">
   <ul>
-    <li>MacroDaily has <strong>no user account</strong> and no server of its own.</li>
+    <li>MacroDaily has <strong>no user account</strong>, and no server of its own keeps your data.</li>
     <li>Everything you log — profile, meals, water, weight — <strong>stays on your device</strong>.</li>
     <li>Your <strong>health data is never sent</strong> to us or to any third party.</li>
     <li>We <strong>do not track you</strong> across apps or websites, show no ads, and sell nothing.</li>
@@ -111,7 +111,7 @@
 <p>To understand how the app is used and to fix crashes, MacroDaily uses two Google Firebase services: <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong>.</p>
 <h3>What is sent</h3>
 <ul>
-  <li><strong>Usage events</strong> describing which steps you reach, not what you eat: app launched, onboarding started / profile submitted / completed, each onboarding screen reached (its name only, never your answer), the MacroDaily Pro screen viewed and the button tapped on it (<em>Notify me</em> or <em>Continue for free</em>), the Apple Health buttons tapped (<em>Fill in from Health</em> during onboarding, <em>Update from Health</em> in your profile, <em>Connect Health</em> on the Today screen) and whether the import found any measurement in Health (never the measurements themselves), notification prompt shown and answered, food search opened, search performed (with the number of results), a result selected, a food added, day completed, for the calories, water and weight screens whether their entry point was shown on the Today screen, the screen opened and the feature used (a food, water or a weigh-in logged or removed; never what or how much), the App Store rating prompt requested, and water or a recent food logged without opening the app, from Siri, Shortcuts, Spotlight, the Action button, a widget or a Control Center control (with where it was triggered from and, for water, the serving chosen: glass or bottle; never the food itself or its amount).</li>
+  <li><strong>Usage events</strong> describing which steps you reach, not what you eat: app launched, onboarding started / profile submitted / completed, each onboarding screen reached (its name only, never your answer), the MacroDaily Pro screen viewed and the button tapped on it (<em>Notify me</em> or <em>Continue for free</em>), the Apple Health buttons tapped (<em>Fill in from Health</em> during onboarding, <em>Update from Health</em> in your profile, <em>Connect Health</em> on the Today screen) and whether the import found any measurement in Health (never the measurements themselves), notification prompt shown and answered, food search opened, search performed (with the number of results), a result selected, a food added, day completed, for the calories, water and weight screens whether their entry point was shown on the Today screen, the screen opened and the feature used (a food, water or a weigh-in logged or removed; never what or how much), the App Store rating prompt requested, for the meal photo analysis of test versions, its start, its outcome (success, no food found or the kind of error), its duration and the number of foods found, then when the foods are added, how many were added, removed or replaced and how much the weights were corrected on average (never the photo, the foods or their weights), and water or a recent food logged without opening the app, from Siri, Shortcuts, Spotlight, the Action button, a widget or a Control Center control (with where it was triggered from and, for water, the serving chosen: glass or bottle; never the food itself or its amount).</li>
   <li><strong>One user property</strong>: whether you tapped <em>Notify me</em> to be told when MacroDaily Pro launches.</li>
   <li><strong>Technical context</strong> collected automatically by these services: a randomly generated app-instance identifier, device model, operating system version, app version, language and approximate country.</li>
   <li><strong>Crash reports</strong>: the stack trace, the state of the app at the moment of the crash, and the recent events above as breadcrumbs.</li>
@@ -123,6 +123,16 @@
 <h3>How to opt out</h3>
 <p>You can object to this measurement at any time, directly in the app: <em>Profile → About → Share usage statistics</em>. Turning it off stops both usage events and crash reports from that moment on, and discards any crash report not yet sent. The choice is kept on your device, including after resetting your account; turn it back on the same way.</p>
 
+<h2>Meal photo analysis (Anthropic), test versions only</h2>
+<p>In test versions of the app distributed through Apple's TestFlight, you can photograph a meal so that the foods on it are recognized. This feature is not available in the App Store version. A photo is analyzed <strong>only when you ask for it</strong>, and only after the app has explained what happens to it and you have agreed. You can withdraw this consent at any time in <em>Profile → About</em>; the next photo then asks again.</p>
+<ul>
+  <li><strong>What is sent</strong>: the photo of your meal, reduced to 1024 pixels and re-encoded without its metadata (no location), and the language of the app. No account identifier, profile data or health data is attached.</li>
+  <li><strong>Who receives it</strong>: the photo goes through a MacroDaily server function hosted by Google Cloud (Firebase, Belgium region), which checks that the request comes from the genuine app (Firebase App Check) and enforces a daily limit, then passes it to <strong>Anthropic, PBC</strong>, the company behind the Claude AI model, which recognizes the foods.</li>
+  <li><strong>What comes back</strong>: the names and estimated weights of the foods. The calories are computed on your device from the Ciqual table, and nothing is added to your log until you have checked and confirmed it.</li>
+  <li><strong>What is kept</strong>: MacroDaily neither stores nor logs the photo. The server function only keeps technical information (the model used, the processing time, the number of foods found, or the error), and a daily scan counter per device, identified by a hash of the app's App Check token. According to Anthropic's published policies, Anthropic does not use the photos to train its models, and deletes them from its systems within 30 days of receipt; it may keep them longer (up to 2 years) if its safety systems flag a request as violating its usage policy, or when the law requires it. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's retention policy</a>.</li>
+  <li><strong>Legal basis and transfers</strong>: your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time. Anthropic is based in the United States: the photo is transferred there under the safeguards of Anthropic's data processing terms.</li>
+</ul>
+
 <h2>Notifications</h2>
 <p>Reminders are <strong>local notifications</strong> scheduled by the app on your device. There is no push server, and no notification token is sent anywhere. You can turn them off in <em>Settings → Notifications → MacroDaily</em>.</p>
 
@@ -131,7 +141,7 @@
   <li>We do not sell or rent your data — to anyone, ever.</li>
   <li>We show no advertising and work with no advertising network or data broker.</li>
   <li>We do not build an advertising profile of you and do not track you across other apps or websites.</li>
-  <li>We do not upload your health or food data to any server of ours — we have none.</li>
+  <li>We do not store your health or food data on any server. A meal photo you choose to analyze is passed on to Anthropic and not kept by us (see above).</li>
 </ul>
 
 <h2>Your rights</h2>
@@ -148,7 +158,7 @@
 
 <header id="fr" lang="fr">
   <h1>MacroDaily — Politique de confidentialité</h1>
-  <p class="meta">Dernière mise à jour : 6 décembre 2026</p>
+  <p class="meta">Dernière mise à jour : 13 décembre 2026</p>
   <p class="lang"><a href="#en">Read in English ↑</a></p>
 </header>
 
@@ -156,7 +166,7 @@
 
 <div class="summary">
   <ul>
-    <li>MacroDaily fonctionne <strong>sans compte utilisateur</strong> et sans serveur qui nous appartienne.</li>
+    <li>MacroDaily fonctionne <strong>sans compte utilisateur</strong>, et aucun serveur à nous ne conserve vos données.</li>
     <li>Tout ce que vous enregistrez — profil, repas, eau, poids — <strong>reste sur votre appareil</strong>.</li>
     <li>Vos <strong>données de santé ne sont jamais transmises</strong>, ni à nous ni à un tiers.</li>
     <li>Nous ne vous <strong>suivons pas</strong> d'une application à l'autre, n'affichons aucune publicité et ne vendons rien.</li>
@@ -196,7 +206,7 @@
 <p>Pour comprendre comment l'application est utilisée et corriger les plantages, MacroDaily utilise deux services Google Firebase : <strong>Google Analytics pour Firebase</strong> et <strong>Firebase Crashlytics</strong>.</p>
 <h3>Ce qui est transmis</h3>
 <ul>
-  <li><strong>Des événements d'usage</strong> décrivant les étapes que vous atteignez, pas ce que vous mangez : lancement de l'app, onboarding démarré / profil renseigné / terminé, chaque écran d'onboarding atteint (son nom seulement, jamais votre réponse), l'écran MacroDaily Pro affiché et le bouton touché (« Me prévenir » ou « Continuer gratuitement »), les boutons Apple Santé touchés (« Remplir depuis Santé » pendant l'onboarding, « Mettre à jour depuis Santé » dans votre profil, « Connecter Santé » sur l'écran Aujourd'hui) et le fait que l'import ait trouvé ou non une mesure dans Santé (jamais les mesures elles-mêmes), demande d'autorisation de notifications affichée et réponse donnée, ouverture de la recherche d'aliments, recherche effectuée (avec le nombre de résultats), résultat sélectionné, aliment ajouté, journée complétée, pour les écrans calories, eau et poids : leur accès affiché sur l'écran Aujourd'hui, l'écran ouvert et la fonction utilisée (un aliment, de l'eau ou une pesée notés ou retirés ; jamais quoi ni combien), la demande de note App Store, ainsi que l'eau ou un aliment récent noté sans ouvrir l'app, depuis Siri, Raccourcis, Spotlight, le bouton Action, un widget ou une commande du Centre de contrôle (avec l'endroit d'où l'action a été lancée et, pour l'eau, la portion choisie : verre ou bouteille ; jamais l'aliment lui-même ni sa quantité).</li>
+  <li><strong>Des événements d'usage</strong> décrivant les étapes que vous atteignez, pas ce que vous mangez : lancement de l'app, onboarding démarré / profil renseigné / terminé, chaque écran d'onboarding atteint (son nom seulement, jamais votre réponse), l'écran MacroDaily Pro affiché et le bouton touché (« Me prévenir » ou « Continuer gratuitement »), les boutons Apple Santé touchés (« Remplir depuis Santé » pendant l'onboarding, « Mettre à jour depuis Santé » dans votre profil, « Connecter Santé » sur l'écran Aujourd'hui) et le fait que l'import ait trouvé ou non une mesure dans Santé (jamais les mesures elles-mêmes), demande d'autorisation de notifications affichée et réponse donnée, ouverture de la recherche d'aliments, recherche effectuée (avec le nombre de résultats), résultat sélectionné, aliment ajouté, journée complétée, pour les écrans calories, eau et poids : leur accès affiché sur l'écran Aujourd'hui, l'écran ouvert et la fonction utilisée (un aliment, de l'eau ou une pesée notés ou retirés ; jamais quoi ni combien), la demande de note App Store, pour l'analyse des photos de repas des versions de test : son lancement, son résultat (réussite, aucun aliment trouvé ou type d'erreur), sa durée et le nombre d'aliments trouvés, puis à l'ajout, combien d'aliments ont été ajoutés, retirés ou remplacés et de combien les poids ont été corrigés en moyenne (jamais la photo, les aliments ni leurs poids), ainsi que l'eau ou un aliment récent noté sans ouvrir l'app, depuis Siri, Raccourcis, Spotlight, le bouton Action, un widget ou une commande du Centre de contrôle (avec l'endroit d'où l'action a été lancée et, pour l'eau, la portion choisie : verre ou bouteille ; jamais l'aliment lui-même ni sa quantité).</li>
   <li><strong>Une propriété utilisateur</strong> : le fait d'avoir touché « Me prévenir » pour être averti du lancement de MacroDaily Pro.</li>
   <li><strong>Un contexte technique</strong> collecté automatiquement par ces services : un identifiant d'instance d'application généré aléatoirement, le modèle d'appareil, la version du système, la version de l'app, la langue et le pays approximatif.</li>
   <li><strong>Les rapports de plantage</strong> : la pile d'appels, l'état de l'application au moment du plantage et les événements récents ci-dessus, en fil d'Ariane.</li>
@@ -208,6 +218,16 @@
 <h3>Comment vous y opposer</h3>
 <p>Vous pouvez vous opposer à cette mesure à tout moment, directement dans l'application : <em>Profil → À propos → Partager les statistiques d'utilisation</em>. Le désactiver arrête dès cet instant l'envoi des événements d'usage comme des rapports de plantage, et supprime les rapports de plantage pas encore transmis. Ce choix est conservé sur votre appareil, y compris après une réinitialisation du compte ; il se réactive au même endroit.</p>
 
+<h2>Analyse des photos de repas (Anthropic), versions de test seulement</h2>
+<p>Dans les versions de test de l'application distribuées par TestFlight d'Apple, vous pouvez photographier un repas pour que ses aliments soient reconnus. Cette fonction n'existe pas dans la version de l'App Store. Une photo n'est analysée <strong>que si vous le demandez</strong>, et seulement après que l'application vous a expliqué ce qu'elle devient et que vous l'avez accepté. Vous pouvez retirer cet accord à tout moment dans <em>Profil → À propos</em> ; la photo suivante le redemande.</p>
+<ul>
+  <li><strong>Ce qui est transmis</strong> : la photo de votre repas, réduite à 1024 pixels et réencodée sans ses métadonnées (aucune localisation), et la langue de l'application. Aucun identifiant de compte, aucune donnée de profil ni de santé n'y est associé.</li>
+  <li><strong>Qui la reçoit</strong> : la photo passe par une fonction serveur de MacroDaily hébergée par Google Cloud (Firebase, région Belgique), qui vérifie que la requête vient bien de l'application (Firebase App Check) et applique une limite quotidienne, puis la transmet à <strong>Anthropic, PBC</strong>, l'entreprise qui conçoit le modèle d'IA Claude, qui reconnaît les aliments.</li>
+  <li><strong>Ce qui revient</strong> : les noms et les poids estimés des aliments. Les calories sont calculées sur votre appareil à partir de la table Ciqual, et rien n'est ajouté à votre journal avant que vous l'ayez vérifié et confirmé.</li>
+  <li><strong>Ce qui est conservé</strong> : MacroDaily ne conserve ni ne journalise la photo. La fonction serveur ne garde que des informations techniques (le modèle utilisé, la durée de traitement, le nombre d'aliments trouvés ou l'erreur), ainsi qu'un compteur quotidien de scans par appareil, identifié par une empreinte du jeton App Check de l'application. D'après les règles publiées par Anthropic, Anthropic n'utilise pas les photos pour entraîner ses modèles et les supprime de ses systèmes sous 30 jours après réception ; elle peut les garder plus longtemps (jusqu'à 2 ans) si ses systèmes de sécurité signalent une requête comme contraire à sa politique d'utilisation, ou si la loi l'exige. Voir la <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">politique de conservation d'Anthropic</a> (en anglais).</li>
+  <li><strong>Base légale et transferts</strong> : votre consentement (art. 6.1.a du RGPD), que vous pouvez retirer à tout moment. Anthropic est établie aux États-Unis : la photo y est transférée avec les garanties prévues par les conditions de traitement des données d'Anthropic.</li>
+</ul>
+
 <h2>Notifications</h2>
 <p>Les rappels sont des <strong>notifications locales</strong>, planifiées par l'application sur votre appareil. Il n'y a ni serveur de push, ni jeton de notification transmis où que ce soit. Vous pouvez les désactiver dans <em>Réglages → Notifications → MacroDaily</em>.</p>
 
@@ -216,7 +236,7 @@
   <li>Nous ne vendons ni ne louons vos données — à personne, jamais.</li>
   <li>Nous n'affichons aucune publicité et ne travaillons avec aucune régie ni courtier en données.</li>
   <li>Nous ne constituons aucun profil publicitaire et ne vous suivons pas sur d'autres applications ou sites.</li>
-  <li>Nous n'envoyons vos données de santé ou alimentaires vers aucun serveur nous appartenant — nous n'en avons aucun.</li>
+  <li>Nous ne conservons vos données de santé ou alimentaires sur aucun serveur. Une photo de repas que vous choisissez d'analyser est transmise à Anthropic et n'est pas conservée par nous (voir plus haut).</li>
 </ul>
 
 <h2>Vos droits</h2>
