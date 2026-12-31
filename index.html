@@ -65,7 +65,7 @@
 
 <header id="en">
   <h1>MacroDaily — Privacy Policy</h1>
-  <p class="meta">Last updated: 20 December 2026</p>
+  <p class="meta">Last updated: 31 December 2026</p>
   <p class="lang"><a href="#fr">Lire en français ↓</a></p>
 </header>
 
@@ -86,6 +86,7 @@
 <ul>
   <li><strong>Profile</strong>: biological sex, age, height, weight, activity level and goal — used to compute your calorie and macro targets.</li>
   <li><strong>Food log</strong>: the foods and meals you record, their quantities and nutritional values, and the date they belong to.</li>
+  <li><strong>Photos of scanned meals</strong> (from version 1.0.4): a small copy of each meal photo you add to your food log, without its metadata, to show the meal in the app. It is never sent to a server.</li>
   <li><strong>Water log</strong> and <strong>weight entries</strong>, with their dates.</li>
   <li><strong>Reminder settings</strong> for local notifications.</li>
 </ul>
@@ -102,7 +103,7 @@
   <tr><td>Write</td><td>Dietary water</td><td>Same, for your water intake</td></tr>
 </table>
 </div>
-<p>You can grant or revoke each of these at any time in <em>Settings → Health → Data Access &amp; Devices → MacroDaily</em>. Health data read by the app is used only to display it to you; it is never transmitted off the device, and never sent to our analytics or crash-reporting providers.</p>
+<p>You can grant or revoke each of these at any time in <em>Settings → Health → Data Access &amp; Devices → MacroDaily</em>. Health data read by the app is used only to display it to you and, from version 1.0.4, to skip a weigh-in reminder you no longer need (iOS may then let the app read your latest weight in the background); it is never transmitted off the device, and never sent to our analytics or crash-reporting providers.</p>
 
 <h2>Food search (Open Food Facts)</h2>
 <p>When you search for a food or scan a barcode, the app queries the public <a href="https://world.openfoodfacts.org/">Open Food Facts</a> database over the internet. The search term or barcode you typed is sent to that service, along with the technical information any web request carries, such as your IP address. No account identifier, profile data or health data is attached to these requests. Open Food Facts is an independent non-profit project with its own <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>.</p>
@@ -129,7 +130,7 @@
   <li><strong>What is sent</strong>: the photo of your meal, reduced to 1024 pixels and re-encoded without its metadata (no location), and the language of the app. No account identifier, profile data or health data is attached.</li>
   <li><strong>Who receives it</strong>: the photo goes through a MacroDaily server function hosted by Google Cloud (Firebase, Belgium region), which checks that the request comes from the genuine app (Firebase App Check) and enforces a daily limit, then passes it to <strong>Anthropic, PBC</strong>, the company behind the Claude AI model, which recognizes the foods.</li>
   <li><strong>What comes back</strong>: the names and estimated weights of the foods. The calories are computed on your device from the Ciqual table, and nothing is added to your log until you have checked and confirmed it.</li>
-  <li><strong>What is kept</strong>: MacroDaily neither stores nor logs the photo. The server function only keeps technical information (the model used, the processing time, the number of foods found, or the error), and a daily scan counter per device, identified by a hash of the app's App Check token. According to Anthropic's published policies, Anthropic does not use the photos to train its models, and deletes them from its systems within 30 days of receipt; it may keep them longer (up to 2 years) if its safety systems flag a request as violating its usage policy, or when the law requires it. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's retention policy</a>.</li>
+  <li><strong>What is kept</strong>: our server function neither stores nor logs the photo. From version 1.0.4, the app keeps a small copy of it on your device only, when you add the meal to your food log; earlier versions keep none. The server function only keeps technical information (the model used, the processing time, the number of foods found, or the error), and a daily scan counter per device, identified by a hash of the app's App Check token. According to Anthropic's published policies, Anthropic does not use the photos to train its models, and deletes them from its systems within 30 days of receipt; it may keep them longer (up to 2 years) if its safety systems flag a request as violating its usage policy, or when the law requires it. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's retention policy</a>.</li>
   <li><strong>Legal basis and transfers</strong>: your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time. Anthropic is based in the United States: the photo is transferred there under the safeguards of Anthropic's data processing terms.</li>
 </ul>
 
@@ -151,7 +152,7 @@
   <li>We do not sell or rent your data — to anyone, ever.</li>
   <li>We work with no data broker. The only advertising network is Google AdMob, for the ad shown during a meal photo analysis (see above), and it never receives your health or food data.</li>
   <li>We do not build an advertising profile of you ourselves and do not track you across other apps or websites (no tracking permission is asked, no IDFA is used).</li>
-  <li>We do not store your health or food data on any server. A meal photo you choose to analyze is passed on to Anthropic and not kept by us (see above).</li>
+  <li>We do not store your health or food data on any server. A meal photo you choose to analyze is passed on to Anthropic and not kept on our servers (see above).</li>
 </ul>
 
 <h2>Your rights</h2>
@@ -168,7 +169,7 @@
 
 <header id="fr" lang="fr">
   <h1>MacroDaily — Politique de confidentialité</h1>
-  <p class="meta">Dernière mise à jour : 20 décembre 2026</p>
+  <p class="meta">Dernière mise à jour : 31 décembre 2026</p>
   <p class="lang"><a href="#en">Read in English ↑</a></p>
 </header>
 
@@ -191,6 +192,7 @@
 <ul>
   <li><strong>Profil</strong> : sexe biologique, âge, taille, poids, niveau d'activité et objectif — servent à calculer vos cibles de calories et de macronutriments.</li>
   <li><strong>Journal alimentaire</strong> : les aliments et repas que vous enregistrez, leurs quantités, leurs valeurs nutritionnelles et la date concernée.</li>
+  <li><strong>Photos des repas scannés</strong> (à partir de la version 1.0.4) : une miniature de chaque photo de repas ajoutée à votre journal, sans ses métadonnées, pour montrer le repas dans l'application. Elle n'est jamais envoyée sur un serveur.</li>
   <li><strong>Consommation d'eau</strong> et <strong>pesées</strong>, avec leurs dates.</li>
   <li><strong>Réglages de rappels</strong> pour les notifications locales.</li>
 </ul>
@@ -207,7 +209,7 @@
   <tr><td>Écriture</td><td>Eau consommée</td><td>Idem, pour votre hydratation</td></tr>
 </table>
 </div>
-<p>Vous pouvez accorder ou révoquer chacune de ces autorisations à tout moment dans <em>Réglages → Santé → Accès aux données et appareils → MacroDaily</em>. Les données de santé lues par l'application servent uniquement à vous être affichées : elles ne quittent jamais l'appareil et ne sont jamais transmises à nos prestataires de mesure d'audience ou de rapport de plantage.</p>
+<p>Vous pouvez accorder ou révoquer chacune de ces autorisations à tout moment dans <em>Réglages → Santé → Accès aux données et appareils → MacroDaily</em>. Les données de santé lues par l'application servent uniquement à vous être affichées et, à partir de la version 1.0.4, à vous éviter un rappel de pesée devenu inutile (iOS peut alors laisser l'application lire votre dernier poids en arrière-plan) : elles ne quittent jamais l'appareil et ne sont jamais transmises à nos prestataires de mesure d'audience ou de rapport de plantage.</p>
 
 <h2>Recherche d'aliments (Open Food Facts)</h2>
 <p>Lorsque vous cherchez un aliment ou scannez un code-barres, l'application interroge la base publique <a href="https://world.openfoodfacts.org/">Open Food Facts</a> via internet. Le terme recherché ou le code-barres saisi est transmis à ce service, avec les informations techniques que comporte toute requête web, dont votre adresse IP. Aucun identifiant de compte, aucune donnée de profil ni de santé n'y est associé. Open Food Facts est un projet associatif indépendant, doté de sa <a href="https://world.openfoodfacts.org/privacy">propre politique de confidentialité</a>.</p>
@@ -234,7 +236,7 @@
   <li><strong>Ce qui est transmis</strong> : la photo de votre repas, réduite à 1024 pixels et réencodée sans ses métadonnées (aucune localisation), et la langue de l'application. Aucun identifiant de compte, aucune donnée de profil ni de santé n'y est associé.</li>
   <li><strong>Qui la reçoit</strong> : la photo passe par une fonction serveur de MacroDaily hébergée par Google Cloud (Firebase, région Belgique), qui vérifie que la requête vient bien de l'application (Firebase App Check) et applique une limite quotidienne, puis la transmet à <strong>Anthropic, PBC</strong>, l'entreprise qui conçoit le modèle d'IA Claude, qui reconnaît les aliments.</li>
   <li><strong>Ce qui revient</strong> : les noms et les poids estimés des aliments. Les calories sont calculées sur votre appareil à partir de la table Ciqual, et rien n'est ajouté à votre journal avant que vous l'ayez vérifié et confirmé.</li>
-  <li><strong>Ce qui est conservé</strong> : MacroDaily ne conserve ni ne journalise la photo. La fonction serveur ne garde que des informations techniques (le modèle utilisé, la durée de traitement, le nombre d'aliments trouvés ou l'erreur), ainsi qu'un compteur quotidien de scans par appareil, identifié par une empreinte du jeton App Check de l'application. D'après les règles publiées par Anthropic, Anthropic n'utilise pas les photos pour entraîner ses modèles et les supprime de ses systèmes sous 30 jours après réception ; elle peut les garder plus longtemps (jusqu'à 2 ans) si ses systèmes de sécurité signalent une requête comme contraire à sa politique d'utilisation, ou si la loi l'exige. Voir la <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">politique de conservation d'Anthropic</a> (en anglais).</li>
+  <li><strong>Ce qui est conservé</strong> : notre fonction serveur ne conserve ni ne journalise la photo. À partir de la version 1.0.4, l'application en garde une miniature, sur votre appareil uniquement, quand vous ajoutez le repas à votre journal ; les versions précédentes n'en gardent aucune. La fonction serveur ne garde que des informations techniques (le modèle utilisé, la durée de traitement, le nombre d'aliments trouvés ou l'erreur), ainsi qu'un compteur quotidien de scans par appareil, identifié par une empreinte du jeton App Check de l'application. D'après les règles publiées par Anthropic, Anthropic n'utilise pas les photos pour entraîner ses modèles et les supprime de ses systèmes sous 30 jours après réception ; elle peut les garder plus longtemps (jusqu'à 2 ans) si ses systèmes de sécurité signalent une requête comme contraire à sa politique d'utilisation, ou si la loi l'exige. Voir la <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">politique de conservation d'Anthropic</a> (en anglais).</li>
   <li><strong>Base légale et transferts</strong> : votre consentement (art. 6.1.a du RGPD), que vous pouvez retirer à tout moment. Anthropic est établie aux États-Unis : la photo y est transférée avec les garanties prévues par les conditions de traitement des données d'Anthropic.</li>
 </ul>
 
@@ -256,7 +258,7 @@
   <li>Nous ne vendons ni ne louons vos données — à personne, jamais.</li>
   <li>Nous ne travaillons avec aucun courtier en données. La seule régie publicitaire est Google AdMob, pour la publicité affichée pendant l'analyse d'une photo de repas (voir plus haut), et elle ne reçoit jamais vos données de santé ou alimentaires.</li>
   <li>Nous ne constituons nous-mêmes aucun profil publicitaire et ne vous suivons pas sur d'autres applications ou sites (aucune autorisation de suivi demandée, aucun IDFA utilisé).</li>
-  <li>Nous ne conservons vos données de santé ou alimentaires sur aucun serveur. Une photo de repas que vous choisissez d'analyser est transmise à Anthropic et n'est pas conservée par nous (voir plus haut).</li>
+  <li>Nous ne conservons vos données de santé ou alimentaires sur aucun serveur. Une photo de repas que vous choisissez d'analyser est transmise à Anthropic et n'est pas conservée sur nos serveurs (voir plus haut).</li>
 </ul>
 
 <h2>Vos droits</h2>
